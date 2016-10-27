@@ -1,6 +1,6 @@
 Terminology:
 
-0. managed/unmanaged code, OS, where stored machine code;
+0. managed/unmanaged code, OS, where is stored machine code;
 1. .NET: 
 
    * CLR: IL + JIT compiler, 
