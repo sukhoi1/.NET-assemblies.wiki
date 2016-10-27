@@ -8,4 +8,9 @@ Terminology:
    * CLR: Garbage collector;
 
 2. ILDASM/ILASM, CMD: assembly, manifest;
-3. Strong/weak named assembly, GAC, public and private key;
+3. Strong named assembly, GAC; Public and private key;
+
+   * Name
+   * Public key
+   * Language
+   * Version (backward compatibility, major version, SOLID: open-closed principle)
