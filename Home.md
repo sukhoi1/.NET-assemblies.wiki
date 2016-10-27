@@ -1,4 +1,4 @@
 Terminology:
 
-1. CLR, IL, JIT compiler;
-2. ILDASM/ILASM, 
+1. .NET: CLR, IL, JIT compiler, .NET Framework class library, GAC;
+2. ILDASM/ILASM, CMD;
