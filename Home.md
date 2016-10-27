@@ -8,7 +8,7 @@ Terminology:
    * CLR: Garbage collector;
 
 2. ILDASM/ILASM, CMD: assembly, manifest;
-3. Strong named assembly, GAC; Public and private key; SN.exe/GACUTIL.eze; satellite assembly;
+3. Strong named assembly, GAC; Public and private key; SN.exe/GACUTIL.exe; satellite assembly;
 
    * Name
    * Public key
