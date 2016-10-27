@@ -4,7 +4,8 @@ Terminology:
 1. .NET: 
 
    * CLR: IL + JIT compiler, 
-   * .NET Framework class library, 
+   * .NET Framework class library (and GAC), 
    * Garbage collector;
 
 2. ILDASM/ILASM, CMD: assembly, manifest;
+3. Strong/weak named assembly, GAC, public and private key;
