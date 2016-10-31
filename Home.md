@@ -14,3 +14,6 @@ Terminology:
    * Public key
    * Language
    * Version (backward compatibility, major version, SOLID: open-closed principle)
+
+4. Binding redirect:
+https://www.youtube.com/watch?v=HjyBzx23h98
