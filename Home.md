@@ -1,5 +1,8 @@
 Terminology:
 
+> See also (IIS, AppPool, Process, App, Heap, Thread, Code, Assemblies) dependency:
+> https://github.com/sukhoi1/Architecture/wiki/2.-IIS,-AppPool,-Process,-App,-Heap,-Thread,-Code,-Assemblies
+
 0. managed/unmanaged code, OS, where is stored machine code;
 1. .NET: 
 
